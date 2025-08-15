@@ -28,7 +28,7 @@ main :: proc() {
     // 46
 }
 
-// copilot solution (I wasn't sure what to do)
+// copilot solution (I wasn't sure what to do here)
 // Average Time in Debug Build:      413 ns
 // Average Time in Optimized Build:   55 ns
 surface_area :: proc(grid: [][]int) -> int {
